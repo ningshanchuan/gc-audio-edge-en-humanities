@@ -1,2 +1,2 @@
 /* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
-LabAudioManifest({"lesson": "edge:china/prc", "voice": "edge en-US-AvaNeural", "en": "0d0d0010 1356da5f 1dbb1e50 22cd5c3f 278c74f3 2babfba0 325a11ee 422b7bc5 4549667b 4e802511 6f6e8252 7141784d 84d5afd0 8b6743ac 9862fd05 c083d13a db65a4ff e86d5852 ee9543f1"});
+LabAudioManifest({"lesson": "edge:china/prc", "voice": "edge en-US-AvaNeural", "en": "081678b8 0d0d0010 1356da5f 1dbb1e50 22cd5c3f 278c74f3 2babfba0 325a11ee 422b7bc5 4549667b 4e802511 6f6e8252 7141784d 84d5afd0 8b6743ac 91894d21 95560c72 9862fd05 9b4b19c8 bf17e3fa c083d13a d2923036 db65a4ff e589f9e1 e86d5852 ed040db0 ee9543f1"});

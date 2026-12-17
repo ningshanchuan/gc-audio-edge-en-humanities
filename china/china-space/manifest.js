@@ -1,2 +1,2 @@
 /* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
-LabAudioManifest({"lesson": "edge:china/china-space", "voice": "edge en-US-AvaNeural", "en": "91f77567"});
+LabAudioManifest({"lesson": "edge:china/china-space", "voice": "edge en-US-AvaNeural", "en": "10c8296f 153ea962 1657560c 19839ac1 25c0ab10 2a0bd234 2d810cc9 321ab785 33612398 401235c3 46cc9f85 566ac40f 5fa9371f 619fe231 64933b15 67779bea 768b59ed 77d661df 7c0796a5 7cd642f0 91f77567 9ea14a9c a6846145 aa2180e5 ae2cf35c b1441fe3 b27fb666 b87492b9 bc21c23e bd2ffd89 beaffef8 c0f08398 c8c179dc ccee9cf3 d0ce9198 db5ead08 e180769d e9b0d561 f3244e6d f5b6b29e fdc019f1"});
