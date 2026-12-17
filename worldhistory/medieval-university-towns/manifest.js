@@ -1,2 +1,2 @@
 /* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
-LabAudioManifest({"lesson": "edge:worldhistory/medieval-university-towns", "voice": "edge en-US-AvaNeural", "en": "8f4403af"});
+LabAudioManifest({"lesson": "edge:worldhistory/medieval-university-towns", "voice": "edge en-US-AvaNeural", "en": "004673ab 0596d9e7 11ae5be1 131dcc02 13dc2992 236b81ed 25921119 27f5f616 2e39ae05 3396c07a 39b65775 407afda3 40e9ceae 51795e17 693b786f 78bf9c34 854ae6b5 86bf151a 8a40ea2c 8f4403af 91512635 a800dee0 ee50e95b"});

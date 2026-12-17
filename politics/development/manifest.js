@@ -1,2 +1,2 @@
 /* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
-LabAudioManifest({"lesson": "edge:politics/development", "voice": "edge en-US-AvaNeural", "en": "222abcf3 247cb116 33c6c249 42dfe6cd 4510abbb 581deebc 5b199972 686e7c33 6ef2a703 87cd6c09 9539dc56 9a9e9f30 a1d9a675 c1352579 d77c1838 de4e2334 fcb2df58"});
+LabAudioManifest({"lesson": "edge:politics/development", "voice": "edge en-US-AvaNeural", "en": "08123b5d 0c88d373 222abcf3 247cb116 33c6c249 3b1c2e97 3bb2136a 42dfe6cd 4510abbb 515932b6 5545f5d3 581deebc 5b199972 686e7c33 6ba43327 6ef2a703 87cd6c09 9539dc56 9a9e9f30 a04a06a5 a1d9a675 aedbd3d1 b518ac92 b6aceb38 c1352579 c6bf64a1 caff4bdb d77c1838 dd76d032 de4e2334 e1cd0dbd fcb2df58"});
