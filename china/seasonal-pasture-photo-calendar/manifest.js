@@ -1,0 +1,2 @@
+/* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
+LabAudioManifest({"lesson": "edge:china/seasonal-pasture-photo-calendar", "voice": "edge en-US-AvaNeural", "en": "038674a8 03a64138 0988ea7e 0faa12ba 1af58797 23b00c37 293d00c4 2b87c15d 2d5fe795 2e89e1bc 3f29ba96 43a730ca 599b0300 5d373d7f 70fb1d5c 99e23ca9 9a5d8807 a559071b a7e99a60 b407e3cc b5146c0d bfaae60d c378add2 c467b236 d785a42e da61325b deff796e f5127603 f88939c1 fc178fa4"});

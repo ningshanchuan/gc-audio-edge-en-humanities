@@ -1,0 +1,2 @@
+/* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
+LabAudioManifest({"lesson": "edge:china/bayan-obo-ore-to-material", "voice": "edge en-US-AvaNeural", "en": "0988ea7e 0b87f33b 1f4d0a06 22b00aa4 2b87c15d 2d5fe795 2f89e34f 33a1cdeb 33adcdb0 37ee323d 6256b8e4 63a4ccce 7a9dca19 80608568 98e23b16 a4590588 a8e99bf3 b407e3cc beaae47a c467b236 c478af65 d885a5c1 e2cd75c4 f5127603 fc178fa4"});

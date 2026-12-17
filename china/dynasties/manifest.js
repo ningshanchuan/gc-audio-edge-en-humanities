@@ -1,0 +1,2 @@
+/* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
+LabAudioManifest({"lesson": "edge:china/dynasties", "voice": "edge en-US-AvaNeural", "en": "0d2dd93b 118adb16 1c79dc14 222abcf3 290dfb9c 33c6c249 3c9dc8c2 41995188 440335af 4510abbb 568e48d6 5b199972 686e7c33 6ef2a703 868103c9 9539dc56 9a9e9f30 a824f5eb b0cfc660 c1352579 c778a342 d77c1838 d8c6a06b db06ce64 de4e2334 ee6d4613"});
